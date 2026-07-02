@@ -108,7 +108,6 @@ table.on( 'deselect', function ( e, dt, type, indexes ) {
   
 
     $(document).ready( function () {
-        $('#table_id').DataTable();
         $( ".closebtn" ).click(function() {
             closeNav();
         });
